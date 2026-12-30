@@ -1,0 +1,5 @@
+firmware/GPIO4RelayWifi/wifi_secrets.h
+tools/wifi-client.json
+build/
+*.bin
+*.elf

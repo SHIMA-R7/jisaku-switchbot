@@ -1,0 +1,5 @@
+{
+  "host": "gpio4-relay.local",
+  "port": 8765,
+  "key": "REPLACE_WITH_SAME_KEY_AS_FIRMWARE"
+}
